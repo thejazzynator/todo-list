@@ -20,19 +20,40 @@ input[type="text"] {
   border-radius: 4px;
 }
 
-button {
-  width: 50%;
-  padding: 10px;
-  background-color: #007bff;
-  margin-left: 10px;
+.form-group {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.form-group input[type="text"] {
+  flex: 1;
+  min-width: 0;
+}
+
+.add-btn,
+.remove-btn {
+  padding: 10px 18px;
   color: white;
   border: none;
   border-radius: 4px;
   cursor: pointer;
 }
 
-button:hover {
-  background-color: #00b34e;
+.add-btn {
+  background-color: #dc3545;
+  min-width: 90px;
+}
+
+.add-btn:hover,
+.remove-btn:hover {
+  opacity: 0.9;
+}
+
+.remove-btn {
+  background-color: #dc3545;
 }
 
 ul {
@@ -45,18 +66,17 @@ li {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 10px;
 }
 
-button {
-  background-color: #dc3545;
-  color: white;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
+.task-text {
+  flex: 1;
 }
 
-button:hover {
-  background-color: #c82333;
+p {
+  text-align: center;
+  color: #888;
+  font-style: italic;
 }
 
 p {
