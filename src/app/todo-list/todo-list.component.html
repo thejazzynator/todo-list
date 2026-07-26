@@ -1,0 +1,19 @@
+<div class="todo-container">
+  <h2>Todo List</h2>
+  <input
+    type="text"
+    [(ngModel)]="newTask"
+    placeholder="Add a new task..."
+    (keyup.enter)="addTask()"
+  />
+
+  <button (click)="addTask()">Add</button>
+
+  <p *ngIf="taskList.length === 0">No tasks to display.</p>
+  <ul *ngIf="taskList.length > 0">
+    <li *ngFor="let task of taskList; let i = index">
+      {{ task }}
+      <button (click)="removeTask(i)">Remove</button>
+    </li>
+  </ul>
+</div>
